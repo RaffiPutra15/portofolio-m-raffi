@@ -73,6 +73,65 @@ footer{padding:32px 0 42px;color:var(--muted);font-size:.9rem;border-top:1px sol
 @media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-layout{grid-template-columns:190px 1fr;gap:34px}.photo-frame,.profile-photo{width:180px}.profile-photo{height:225px}}
 @media(max-width:600px){.wrap{padding:0 18px}nav{align-items:flex-start;flex-direction:column;padding:18px 0}.nav-links{gap:16px}.hero{padding:40px 0 58px}.hero-layout{grid-template-columns:1fr;gap:30px}.photo-frame,.profile-photo{width:150px}.profile-photo{height:175px}.hero h1{font-size:clamp(2.5rem,12vw,3.7rem)}section{padding:52px 0}.grid{grid-template-columns:1fr}.thumb{height:210px}.contact-card{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important}}
+
+/* ===== BAGIAN SKILLS ===== */
+.skill-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.skill-card {
+  padding: 25px;
+  background: #ffffff;
+  border: 2px solid #181C3A;
+  border-radius: 18px;
+  box-shadow: 5px 5px 0 #D5D9EC;
+  transition: 0.3s;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 8px 8px 0 #D5D9EC;
+}
+
+.skill-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.skill-card h3 {
+  font-size: 1.3rem;
+  margin-bottom: 15px;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.skill-tags span {
+  padding: 7px 12px;
+  background: #EEF0F8;
+  border: 1px solid #D5D9EC;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media(max-width:850px) {
+  .skill-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media(max-width:600px) {
+  .skill-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 </style>
 </head>
 <body>
@@ -80,6 +139,11 @@ footer{padding:32px 0 42px;color:var(--muted);font-size:.9rem;border-top:1px sol
  <nav>
   <a class="brand" href="#home">M.Raffi<span>.</span></a>
   <div class="nav-links">
+  <a href="#tentang">Tentang</a>
+  <a href="#karya">Project</a>
+  <a href="#keahlian">Keahlian</a>
+  <a href="#kontak">Kontak</a>
+</div>
    <a href="#tentang">Tentang</a><a href="#karya">Project</a><a href="#kontak">Kontak</a>
   </div>
  </nav>
@@ -141,6 +205,47 @@ footer{padding:32px 0 42px;color:var(--muted);font-size:.9rem;border-top:1px sol
    </article>
   </div>
  </div>
+</section>
+
+<section id="keahlian">
+  <div class="wrap">
+
+    <p class="section-kicker">Tools & Kemampuan</p>
+    <h2>Kemampuan / Skills</h2>
+
+    <div class="skill-grid">
+
+      <article class="skill-card">
+        <div class="skill-icon">🎮</div>
+        <h3>Game Development</h3>
+        <div class="skill-tags">
+          <span>Unity</span>
+          <span>Roblox Studio</span>
+          <span>Game Design</span>
+          <span>Gameplay Mechanics</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-icon">🎨</div>
+        <h3>Design & Modelling</h3>
+        <div class="skill-tags">
+          <span>Figma (UI/UX)</span>
+          <span>Canva (Graphic Design)</span>
+        </div>
+      </article>
+
+      <article class="skill-card">
+        <div class="skill-icon">📁</div>
+        <h3>Office Skills</h3>
+        <div class="skill-tags">
+          <span>Microsoft Word</span>
+          <span>PowerPoint</span>
+        </div>
+      </article>
+
+    </div>
+  </div>
 </section>
 
 <section id="kontak" class="contact">
